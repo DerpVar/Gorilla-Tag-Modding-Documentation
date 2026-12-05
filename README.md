@@ -16,48 +16,71 @@ In order for you to get gorilla tag your gonna need to buy it on steam obvisuall
 
 # Ways to install Beplnex
 
-1. [Simple Mod Manager](https://github.com/ItzGameDev/Simple-Mod-Manager/releases) I recommend
 
-Author: ItzGames
+<details>
+  <summary><b>1. Simple Mod Manager</b></summary>
 
-Windows: Supported
+- **Author: ItzGames** 
 
-Mac: Not Supported
+[Install](https://github.com/ItzGameDev/Simple-Mod-Manager/releases)
 
-Linux: Supported
+OS  | Info
+------------- | -------------
+Windows  | ✅
+MacOS  | ❌
+Linux  | ✅
 
-[Tutorial](https://www.youtube.com/watch?v=6rtqkNOtJV8&t=3s) 
+</details>
 
-2. [MonkeModManager](https://github.com/NgbatzYT/MonkeModManager/releases/) the official gorilla tag modding community recommends
+<details>
+  <summary><b>2. MonkeModManager</b></summary>
+- **Author: iiDk** 
 
-Author: NgBatz
+[Install](https://tianjo.cc/goldentrophy/MonkeModManager)
 
-Windows: Supported
+OS  | Info
+------------- | -------------
+Windows  | ✅
+MacOS  | ❌
+Linux  | ❌
 
-Mac: Not Supported
+</details>
 
-Linux: Not Supported
+<details>
+  <summary><b>3. Sevs Mod Manager</b></summary>
+- **Author: Sev** 
 
-3. [Sevs Mod Manager](https://github.com/sevvy-wevvy/sevs-mod-manager/releases/)
+[Install](https://github.com/sevvy-wevvy/sevs-mod-manager/releases/)
 
-Author: Sev
+OS  | Info
+------------- | -------------
+Windows  | ✅
+MacOS  | ✅
+Linux  | ✅
 
-Windows: Supported
+</details>
 
-Mac: Supported
+<details>
+  <summary><b>4. PowerShell Installation</b></summary>
+- **Author: Derp.Variable me :3** 
 
-Linux: Supported
-
-4. [Beplnex.Cat Coming Soon]()
-
-5. [PowerShell Installation](https://github.com/DerpVar/Beplnex-Gorilla-Tag/blob/main/Beplnex.bat)
 ```bash
 Invoke-WebRequest -Uri "https://github.com/DerpVar/Beplnex-Gorilla-Tag/blob/main/Beplnex.bat" -OutFile "$env:TEMP\Beplnex.bat"
 Unblock-File "$env:TEMP\Beplnex.bat"
 Start-Process -FilePath "$env:TEMP\Beplnex.bat" -Verb RunAs -WorkingDirectory $env:TEMP
 ```
-6. [Manual Installation](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.6)
+
+</details>
+
+<details>
+  <summary><b>5. Manual Install</b></summary>
+- **Author: Official Beplnex Team** 
+
+[Install](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.6)
+
 Download the ZIP and put it in your Gorilla Tag Folder
+
+</details>
 
 *WARNING WHEN UR SCARED OF VIRUSES ON MENUS OR MODS YOU COULD ALSO CHECK IF ITS OPENSOURCED*
 
@@ -168,6 +191,9 @@ GTPlayer.Instance.maxJumpSpeed = 9f;
 This is saying that it changed the Players maxspeed making it faster as GTPlayer is saying the player and instance finds stuff in GTPlayer and you can change the value of the maxspeed
 
 if you want more tutorials on how to make menus [DynamicGaming](https://www.youtube.com/@DynamicGamingOfficial) has great tutorials to follow
+
+> "You wouldn't steal a method."<br>
+> [🎥 *(Or would you?)*](https://www.youtube.com/watch?v=zMBqPdMzZ9E)
 
 # To contact me through these if you need help with anything
 Discord ID: 
