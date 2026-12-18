@@ -34,7 +34,7 @@ Linux  | ✅
 
 <details>
   <summary><b>2. MonkeModManager</b></summary>
-- **Author: iiDk** 
+Author: iiDk
 
 [Install](https://tianjo.cc/goldentrophy/MonkeModManager)
 
@@ -48,7 +48,7 @@ Linux  | ❌
 
 <details>
   <summary><b>3. Sevs Mod Manager</b></summary>
-- **Author: Sev** 
+Author: Sev
 
 [Install](https://github.com/sevvy-wevvy/sevs-mod-manager/releases/)
 
@@ -62,7 +62,7 @@ Linux  | ✅
 
 <details>
   <summary><b>4. PowerShell Installation</b></summary>
-- **Author: Derp.Variable me :3** 
+Author: Derp.Variable
 
 ```bash
 Invoke-WebRequest -Uri "https://github.com/DerpVar/Beplnex-Gorilla-Tag/blob/main/Beplnex.bat" -OutFile "$env:TEMP\Beplnex.bat"
@@ -74,7 +74,7 @@ Start-Process -FilePath "$env:TEMP\Beplnex.bat" -Verb RunAs -WorkingDirectory $e
 
 <details>
   <summary><b>5. Manual Install</b></summary>
-- **Author: Official Beplnex Team** 
+Author: Official Beplnex Team
 
 [Install](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.6)
 
