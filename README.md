@@ -15,7 +15,17 @@ In order for you to get gorilla tag your gonna need to buy it on steam obvisuall
 [Meta](https://www.meta.com/experiences/pcvr/gorilla-tag/3262063300561328/?srsltid=AYCX9vIk-Wx7xQrN8T5SfnR_u27L-2V0p6TWUqO-wpPAV01AYVM8O2bH)
 
 # Ways to install Beplnex
+These are many ways to install it if you want to install it manually it is the last option but personal managers are recommended
 
+
+When Beplnex is installed it should be in your gorilla tag folder if you can't find it through steam it should be at this file location
+`C:\Program Files (x86)\Steam\steamapps\common\Gorilla Tag`
+
+The beplnex folder is your modding folder and the plugins is where you put your actual mods which is at this file location
+
+`C:\Program Files (x86)\Steam\steamapps\common\Gorilla Tag\BepInEx\plugins`
+
+Choose the way you want to install beplnex down here if you do not want to have to install it manually
 
 <details>
   <summary><b>1. Simple Mod Manager</b></summary>
