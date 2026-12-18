@@ -45,7 +45,7 @@ Windows  | ✅
 MacOS  | ❌
 Linux  | ❌
 
-[Video Tutorial]([https://www.youtube.com/watch?v=6rtqkNOtJV8](https://www.youtube.com/watch?v=QHa0ODQbqVs))
+[Video Tutorial](https://www.youtube.com/watch?v=QHa0ODQbqVs)
 </details>
 
 <details>
